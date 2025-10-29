@@ -23,3 +23,4 @@ Uma aplicação para poder gerenciar os livros que possui e o estado da leitura.
   - ISBN
   - Nota
   - Comentários
+  - Estado da leitura [não lido, lendo, lido]
